@@ -117,3 +117,12 @@
   .about-grid>div:first-child{grid-column:2;grid-row:1;text-align:left}
   .about-grid .meaning{grid-column:1;grid-row:1;justify-self:start;margin-right:0;margin-left:calc(var(--gutter)*-.75)}
 }
+
+/* Mobile wordmark and tagline form a single, tightly spaced lockup. */
+@media(max-width:650px){
+  .header{padding-top:12px;padding-bottom:0;gap:10px;min-height:0}
+  .header>.logo{font-size:clamp(70px,20vw,110px);line-height:.94;letter-spacing:-.09em}
+  .menu-toggle{flex-shrink:0;align-self:center}
+  .hero-copy{padding-top:5px}
+  .hero-tagline{margin-top:0;white-space:normal}
+}
